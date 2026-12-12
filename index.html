@@ -1177,7 +1177,7 @@
     return t;
   }
   function setHTML(id, html){ var el = document.getElementById(id); if(el) el.innerHTML = html; }
-  function setText(id, v){ var el = document.getElementById(id); if(el && v != null && v !== "") el.textContent = v; }
+  function setText(id, v){ var el = document.getElementById(id); if(el && typeof v === "string") el.textContent = v; }
   function pad2(n){ return (n < 10 ? "0" : "") + n; }
 
   /* ---------------- data ---------------- */
