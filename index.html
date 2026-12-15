@@ -3,9 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>아인 디자인 스튜디오 | 인테리어 디자인 · 시공</title>
-<meta name="description" content="서울 아파트 리모델링 인테리어. 상담·설계·자재 선정·현장 감리까지 대표가 직접 맡는 1:1 인테리어 스튜디오입니다. 2026년 시공 현장 11곳의 사진과 자재를 공개합니다.">
+<title>아파트·상가 인테리어 디자인·시공 | 아인 디자인 스튜디오 — 서울 노원·도봉·강북·성북, 경기 양주·의정부·남양주·구리</title>
+<meta name="description" content="서울 노원·도봉·강북·성북과 경기 양주·의정부·남양주·구리의 아파트·상가 인테리어 디자인·시공. 상담·설계·자재 선정·현장 감리까지 대표가 직접 맡는 1:1 인테리어 스튜디오입니다. 부분 시공과 견적 상담은 네이버폼·전화로 받습니다.">
+<meta name="keywords" content="인테리어,인테리어 디자인,인테리어 시공,아파트 인테리어,상가 인테리어,아파트 리모델링,주거 인테리어,부분 시공,욕실 리모델링,주방 리모델링,도배,장판,노원구 인테리어,도봉구 인테리어,강북구 인테리어,성북구 인테리어,양주 인테리어,의정부 인테리어,남양주 인테리어,구리 인테리어,아인 디자인 스튜디오">
 <meta name="author" content="아인 디자인 스튜디오">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://aindesignstudio.vercel.app/">
 <link rel="icon" href="logo.png" type="image/png">
 <link rel="apple-touch-icon" href="logo.png">
@@ -15,8 +17,8 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="아인 디자인 스튜디오">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="아인 디자인 스튜디오 | 인테리어 디자인 · 시공">
-<meta property="og:description" content="상담·설계·자재 선정·현장 감리까지 대표가 직접 맡는 1:1 인테리어 스튜디오. 2026년 시공 현장 11곳의 사진과 자재를 공개합니다.">
+<meta property="og:title" content="아인 디자인 스튜디오 | 아파트·상가 인테리어 디자인·시공">
+<meta property="og:description" content="서울 노원·도봉·강북·성북, 경기 양주·의정부·남양주·구리의 아파트·상가 인테리어. 상담·설계·자재 선정·현장 감리까지 대표가 직접 맡는 1:1 인테리어 스튜디오입니다.">
 <meta property="og:url" content="https://aindesignstudio.vercel.app/">
 <meta property="og:image" content="https://aindesignstudio.vercel.app/og-image.jpg">
 <meta property="og:image:secure_url" content="https://aindesignstudio.vercel.app/og-image.jpg">
@@ -25,8 +27,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="화이트·아이보리 톤으로 마감한 아파트 거실 — 아인 디자인 스튜디오 시공 현장">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="아인 디자인 스튜디오 | 인테리어 디자인 · 시공">
-<meta name="twitter:description" content="상담·설계·자재 선정·현장 감리까지 대표가 직접 맡는 1:1 인테리어 스튜디오. 2026년 시공 현장 11곳의 사진과 자재를 공개합니다.">
+<meta name="twitter:title" content="아인 디자인 스튜디오 | 아파트·상가 인테리어 디자인·시공">
+<meta name="twitter:description" content="서울 노원·도봉·강북·성북, 경기 양주·의정부·남양주·구리의 아파트·상가 인테리어. 상담·설계·자재·현장 감리까지 대표가 직접 맡는 1:1 인테리어 스튜디오입니다.">
 <meta name="twitter:image" content="https://aindesignstudio.vercel.app/og-image.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -481,6 +483,48 @@
     .step-n{padding-top:0}
   }
 
+  /* ---------- faq ---------- */
+  #faq{background:var(--paper)}
+  .faqs{border-top:1px solid var(--line)}
+  .faq{border-bottom:1px solid var(--line)}
+  .faq-btn{
+    width:100%;display:grid;grid-template-columns:auto 1fr auto;
+    align-items:start;gap:14px;padding:22px 0;text-align:left;
+  }
+  .faq-n{
+    font-family:var(--latin);font-size:11px;letter-spacing:.14em;color:var(--oak);
+    padding-top:5px;
+  }
+  .faq-q{font-family:var(--serif);font-size:clamp(16.5px,3.9vw,20px);line-height:1.45;letter-spacing:-.02em}
+  .faq-ico{
+    position:relative;width:24px;height:24px;flex:0 0 24px;
+    border:1px solid var(--line-strong);border-radius:50%;
+    display:grid;place-items:center;margin-top:2px;
+    transition:transform .4s var(--ease),background .3s var(--ease),border-color .3s var(--ease);
+  }
+  .faq-ico::before,.faq-ico::after{
+    content:"";position:absolute;background:var(--ink-soft);
+    transition:opacity .3s var(--ease),background .3s var(--ease);
+  }
+  .faq-ico::before{width:9px;height:1px}
+  .faq-ico::after{width:1px;height:9px}
+  .faq[open] .faq-ico{background:var(--ink);border-color:var(--ink)}
+  .faq[open] .faq-ico::before,.faq[open] .faq-ico::after{background:var(--paper)}
+  .faq[open] .faq-ico::after{opacity:0}
+  .faq-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s var(--ease)}
+  .faq[open] .faq-body{grid-template-rows:1fr}
+  .faq-body > div{overflow:hidden}
+  .faq-body p{
+    margin:0 0 22px;padding-left:28px;
+    font-size:13.5px;line-height:1.85;color:var(--ink-soft);max-width:62ch;
+  }
+  .faq-body p b{color:var(--ink);font-weight:600}
+  .faq-body p a{color:var(--oak);text-decoration:underline;text-underline-offset:3px}
+  @media(min-width:860px){
+    .faq-btn{padding:26px 0}
+    .faq-body p{padding-left:0;padding-right:38px;margin-bottom:28px}
+  }
+
   /* ---------- estimate ---------- */
   #estimate{background:var(--paper-2);position:relative}
   .est-grid{display:grid;gap:clamp(24px,4vw,40px)}
@@ -808,6 +852,154 @@
     .hero-media img{transform:none}
   }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["HomeAndConstructionBusiness", "LocalBusiness"],
+  "@id": "https://aindesignstudio.vercel.app/#business",
+  "name": "아인 디자인 스튜디오",
+  "alternateName": "AIN DESIGN STUDIO",
+  "url": "https://aindesignstudio.vercel.app/",
+  "description": "서울 노원·도봉·강북·성북과 경기 양주·의정부·남양주·구리의 아파트·상가 인테리어 디자인·시공. 상담·설계·자재 선정·현장 감리까지 대표가 직접 맡는 1:1 인테리어 스튜디오입니다.",
+  "telephone": "+82-10-9838-2440",
+  "image": "https://aindesignstudio.vercel.app/og-image.jpg",
+  "logo": "https://aindesignstudio.vercel.app/logo.png",
+  "founder": {
+    "@type": "Person",
+    "name": "김지현"
+  },
+  "sameAs": [
+    "https://blog.naver.com/ain_design_studio",
+    "https://www.instagram.com/ain_design_studio"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+82-10-9838-2440",
+    "contactType": "견적 상담",
+    "areaServed": "KR",
+    "availableLanguage": "ko"
+  },
+  "potentialAction": {
+    "@type": "ReserveAction",
+    "name": "네이버폼 견적 문의",
+    "target": {
+      "@type": "EntryPoint",
+      "urlTemplate": "https://naver.me/Gmp9qft5",
+      "actionPlatform": [
+        "http://schema.org/DesktopWebPlatform",
+        "http://schema.org/MobileWebPlatform"
+      ],
+      "inLanguage": "ko"
+    }
+  },
+  "areaServed": [
+    {"@type": "AdministrativeArea", "name": "서울특별시 노원구"},
+    {"@type": "AdministrativeArea", "name": "서울특별시 도봉구"},
+    {"@type": "AdministrativeArea", "name": "서울특별시 강북구"},
+    {"@type": "AdministrativeArea", "name": "서울특별시 성북구"},
+    {"@type": "AdministrativeArea", "name": "경기도 양주시"},
+    {"@type": "AdministrativeArea", "name": "경기도 의정부시"},
+    {"@type": "AdministrativeArea", "name": "경기도 남양주시"},
+    {"@type": "AdministrativeArea", "name": "경기도 구리시"}
+  ],
+  "knowsAbout": [
+    "아파트 인테리어 디자인",
+    "아파트 리모델링",
+    "상가 인테리어",
+    "주거 공간 인테리어 시공",
+    "부분 시공",
+    "욕실 리모델링",
+    "주방 리모델링",
+    "도배·장판 시공"
+  ],
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "아파트 인테리어 디자인·시공",
+        "serviceType": "주거 공간 인테리어 디자인 및 시공",
+        "areaServed": "서울 노원·도봉·강북·성북, 경기 양주·의정부·남양주·구리"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "상가·사무실 인테리어 시공",
+        "serviceType": "상업 공간 인테리어 디자인 및 시공",
+        "areaServed": "서울 노원·도봉·강북·성북, 경기 양주·의정부·남양주·구리"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "부분 시공 (도배·장판·욕실·주방)",
+        "serviceType": "부분 공정 인테리어 시공",
+        "areaServed": "서울 노원·도봉·강북·성북, 경기 양주·의정부·남양주·구리"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://aindesignstudio.vercel.app/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "견적 상담은 어떤 순서로 진행되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네이버폼 견적서나 전화로 문의를 남겨 주시면 대표가 직접 연락드립니다. 평형과 원하시는 범위, 예산을 먼저 확인하고 현장 실측과 상담을 잡습니다. 실측 뒤에는 도면과 3D 시안, 공정별로 나눈 견적을 드리고, 견적에 동의하시면 계약과 시공 일정을 정합니다. 시공 기간에는 대표가 현장을 직접 봅니다. 문의는 네이버폼(naver.me/Gmp9qft5)이나 010-9838-2440으로 주시면 됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "공사 기간은 얼마나 걸리나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "현장 상태와 공정 수에 따라 달라집니다. 도배·장판처럼 한두 공정만 하는 부분 시공은 보통 1~2주, 철거부터 설비·목공·도장·타일·도배·마루까지 이어지는 전체 올수리는 4~6주를 기준으로 일정을 잡습니다. 정확한 기간은 실측과 견적 단계에서 공정표로 함께 적어 드립니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "부분 시공도 가능한가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네, 부분 공정도 상담 가능합니다. 도배·장판·욕실·주방처럼 필요한 곳만 범위를 정해 견적을 드립니다. 예를 들어 욕실 한 곳, 주방 상부장 교체, 거실 도배와 마루 교체 같은 경우입니다. 철거가 필요한 공정은 기존 상태를 먼저 확인해야 범위와 기간이 정해집니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "자재는 어떻게 고르나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "자재 미팅에서 직접 보고 고르십니다. 벽지·마루·타일·도어·수전 샘플을 챙겨 현장이나 가까운 곳에서 만나 손에 들고 비교하시고, 예산에 맞는 대안도 함께 보여드립니다. 견적서에는 자재 이름과 규격을 적어 두고, 현장에 들어오는 자재가 견적서와 같도록 대표가 확인합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "카드 결제와 세금계산서 발행이 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "결제 수단과 증빙 방법은 계약 전에 정리해 드립니다. 상담 때 카드 결제나 세금계산서 발행이 필요하신지 알려 주시면 견적서와 계약서에 함께 적고, 대금 지급 일정도 그때 맞춰 정합니다. 사업자 명의로 진행하시는 경우 필요한 서류도 미리 안내드립니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "시공 후 하자 보수는 어떻게 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "시공 중 마감선과 자재 상태를 사진으로 공유하고, 입주 전에 한 번 더 현장을 돌며 하자 점검을 하고 끝냅니다. 입주 뒤에 마감이 들뜨거나 도어·수전 같은 곳에 문제가 생기면 연락 주세요. 하자 범위와 보수 기간은 계약서에 적어 드리고, 접수가 되면 현장을 다시 확인한 뒤 보수 일정을 잡아 드립니다."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <div class="progress" id="progress"></div>
@@ -821,6 +1013,7 @@
       <a href="#studio">스튜디오</a>
       <a href="#spaces">시공 사례</a>
       <a href="#process">프로세스</a>
+      <a href="#faq">FAQ</a>
       <a href="#estimate">견적 문의</a>
     </nav>
     <a class="top-phone" href="tel:01098382440" aria-label="전화 상담 010-9838-2440" id="topPhone">
@@ -986,12 +1179,92 @@
     </div>
   </section>
 
+  <!-- FAQ -->
+  <section class="sec" id="faq">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div>
+          <p class="eyebrow"><b>04</b> — FAQ</p>
+          <h2>자주 묻는<br>질문들.</h2>
+        </div>
+        <div class="right">
+          <p class="lede">서울 노원·도봉·강북·성북과 경기 양주·의정부·남양주·구리에서 아파트·상가 인테리어를 합니다. 상담 전에 가장 많이 받는 질문을 모았고, 여기에 없는 내용은 전화나 네이버폼으로 물어보시면 대표가 직접 답변드립니다.</p>
+        </div>
+      </div>
+
+      <div class="faqs rv" id="faqs">
+        <div class="faq" open>
+          <button class="faq-btn" aria-expanded="true" aria-controls="faq-a1">
+            <span class="faq-n">01</span>
+            <span class="faq-q">견적 상담은 어떤 순서로 진행되나요?</span>
+            <span class="faq-ico" aria-hidden="true"></span>
+          </button>
+          <div class="faq-body" id="faq-a1" role="region" aria-label="견적 상담과 진행 절차"><div>
+            <p><a class="js-naverform" href="https://naver.me/Gmp9qft5" target="_blank" rel="noopener">네이버폼 견적서</a>나 전화로 문의를 남겨 주시면 <b>대표가 직접 연락드립니다</b>. 평형과 원하시는 범위, 예산을 먼저 확인하고 현장 실측과 상담을 잡습니다. 실측 뒤에는 도면과 3D 시안, 공정별로 나눈 견적을 드리고, 견적에 동의하시면 계약과 시공 일정을 정합니다. 시공 기간에는 대표가 현장을 직접 봅니다. 문의는 네이버폼이나 010-9838-2440으로 주시면 됩니다.</p>
+          </div></div>
+        </div>
+        <div class="faq">
+          <button class="faq-btn" aria-expanded="false" aria-controls="faq-a2">
+            <span class="faq-n">02</span>
+            <span class="faq-q">공사 기간은 얼마나 걸리나요?</span>
+            <span class="faq-ico" aria-hidden="true"></span>
+          </button>
+          <div class="faq-body" id="faq-a2" role="region" aria-label="공사 기간"><div>
+            <p>현장 상태와 공정 수에 따라 달라집니다. 도배·장판처럼 한두 공정만 하는 <b>부분 시공은 보통 1~2주</b>, 철거부터 설비·목공·도장·타일·도배·마루까지 이어지는 <b>전체 올수리는 4~6주</b>를 기준으로 일정을 잡습니다. 정확한 기간은 실측과 견적 단계에서 공정표로 함께 적어 드립니다.</p>
+          </div></div>
+        </div>
+        <div class="faq">
+          <button class="faq-btn" aria-expanded="false" aria-controls="faq-a3">
+            <span class="faq-n">03</span>
+            <span class="faq-q">부분 시공도 가능한가요?</span>
+            <span class="faq-ico" aria-hidden="true"></span>
+          </button>
+          <div class="faq-body" id="faq-a3" role="region" aria-label="부분 시공"><div>
+            <p>네, <b>부분 공정도 상담 가능합니다</b>. 도배·장판·욕실·주방처럼 필요한 곳만 범위를 정해 견적을 드립니다. 예를 들어 욕실 한 곳, 주방 상부장 교체, 거실 도배와 마루 교체 같은 경우입니다. 철거가 필요한 공정은 기존 상태를 먼저 확인해야 범위와 기간이 정해집니다.</p>
+          </div></div>
+        </div>
+        <div class="faq">
+          <button class="faq-btn" aria-expanded="false" aria-controls="faq-a4">
+            <span class="faq-n">04</span>
+            <span class="faq-q">자재는 어떻게 고르나요?</span>
+            <span class="faq-ico" aria-hidden="true"></span>
+          </button>
+          <div class="faq-body" id="faq-a4" role="region" aria-label="자재 선정과 마감"><div>
+            <p><b>자재 미팅에서 직접 보고 고르십니다.</b> 벽지·마루·타일·도어·수전 샘플을 챙겨 현장이나 가까운 곳에서 만나 손에 들고 비교하시고, 예산에 맞는 대안도 함께 보여드립니다. 견적서에는 자재 이름과 규격을 적어 두고, 현장에 들어오는 자재가 견적서와 같도록 대표가 확인합니다.</p>
+          </div></div>
+        </div>
+        <div class="faq">
+          <button class="faq-btn" aria-expanded="false" aria-controls="faq-a5">
+            <span class="faq-n">05</span>
+            <span class="faq-q">카드 결제와 세금계산서 발행이 되나요?</span>
+            <span class="faq-ico" aria-hidden="true"></span>
+          </button>
+          <div class="faq-body" id="faq-a5" role="region" aria-label="카드 결제와 세금계산서"><div>
+            <p><b>결제 수단과 증빙 방법은 계약 전에 정리해 드립니다.</b> 상담 때 카드 결제나 세금계산서 발행이 필요하신지 알려 주시면 견적서와 계약서에 함께 적고, 대금 지급 일정도 그때 맞춰 정합니다. 사업자 명의로 진행하시는 경우 필요한 서류도 미리 안내드립니다.</p>
+          </div></div>
+        </div>
+        <div class="faq">
+          <button class="faq-btn" aria-expanded="false" aria-controls="faq-a6">
+            <span class="faq-n">06</span>
+            <span class="faq-q">시공 후 하자 보수는 어떻게 하나요?</span>
+            <span class="faq-ico" aria-hidden="true"></span>
+          </button>
+          <div class="faq-body" id="faq-a6" role="region" aria-label="시공 후 A/S"><div>
+            <p>시공 중 마감선과 자재 상태를 사진으로 공유하고, <b>입주 전에 한 번 더 현장을 돌며 하자 점검</b>을 하고 끝냅니다. 입주 뒤에 마감이 들렸거나 도어·수전 같은 곳에 문제가 생기면 연락 주세요. 하자 범위와 보수 기간은 계약서에 적어 드리고, 접수가 되면 현장을 다시 확인한 뒤 보수 일정을 잡아 드립니다.</p>
+          </div></div>
+        </div>
+      </div>
+
+      <p class="note-line">상담과 견적은 무료입니다. 견적을 받으신 뒤 진행 여부를 정하셔도 됩니다.</p>
+    </div>
+  </section>
+
   <!-- ESTIMATE -->
   <section class="sec" id="estimate">
     <div class="wrap">
       <div class="est-grid">
         <div class="est-intro rv">
-          <p class="eyebrow"><b>04</b> — Estimate</p>
+          <p class="eyebrow"><b>05</b> — Estimate</p>
           <h2>우리 집도<br>이렇게 바뀔 수 있을까요?</h2>
           <p class="lede">평형과 원하시는 범위만 알려 주시면 됩니다. 아래에 남겨 주신 내용을 보시고 대표가 직접 연락드립니다.</p>
 
@@ -1427,6 +1700,24 @@
   }
   applySteps();
   if(wide.addEventListener) wide.addEventListener("change", applySteps);
+
+  /* ---------------- faq accordion ---------------- */
+  var faqItems = $$(".faq");
+  faqItems.forEach(function(item){
+    var btn = $(".faq-btn", item);
+    if(!btn) return;
+    btn.addEventListener("click", function(){
+      var willOpen = !item.hasAttribute("open");
+      faqItems.forEach(function(other){
+        if(other === item) return;
+        other.removeAttribute("open");
+        var ob = $(".faq-btn", other);
+        if(ob) ob.setAttribute("aria-expanded", "false");
+      });
+      item.toggleAttribute("open", willOpen);
+      btn.setAttribute("aria-expanded", String(willOpen));
+    });
+  });
 
   /* ---------------- area ---------------- */
   var range = $("#area"), areaOut = $("#areaOut"), areaPills = $$("#areaPills .pill");
