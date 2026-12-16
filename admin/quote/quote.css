@@ -663,3 +663,15 @@ html.is-embed .layout{padding-top:14px}
   body{padding-bottom:calc(238px + env(safe-area-inset-bottom))}
   .toast{bottom:calc(236px + env(safe-area-inset-bottom))}
 }
+
+/* 모바일: 공종 컨트롤을 2열 그리드로 정렬 */
+@media (max-width:640px){
+  .ctl-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 10px;align-items:start}
+  .ctl{width:100%}
+  .ctl-sel{width:100%;max-width:none;min-width:0}
+  .ctl-in{width:100%}
+  .ctl-inp{width:100%;max-width:none;flex:1}
+  .ctl-ja{position:static}
+  .ctl-wide{grid-column:1/-1}
+  .ctl-toggle{flex-direction:row;height:auto;padding-bottom:4px}
+}
