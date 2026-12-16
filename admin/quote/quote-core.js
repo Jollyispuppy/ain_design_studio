@@ -478,10 +478,10 @@
       var detail = detailRows[cat.id];
       put(rr, 1, i + 1);
       put(rr, 2, cat.twName || cat.name);
-      put(rr, 3, names.length ? shortList(names, 8) : "");
+      put(rr, 3, names.length ? shortList(names, 4) : "");
       put(rr, 4, "식");
       if (detail) put(rr, 7, fcell("G" + detail.sub, info.amount));
-      height(rr, 34);
+      height(rr, 30);
     });
 
     put(R_SUB, 2, "Sub Total");
