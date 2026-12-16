@@ -183,6 +183,17 @@
 
   .empty{padding:24px 12px;text-align:center;color:var(--muted);font-size:13px;border:1px dashed var(--line2)}
   .up-tag{font-size:11px;color:var(--oak);border:1px solid rgba(139,111,86,.35);padding:1px 6px;border-radius:999px}
+
+  /* 견적서 작성 탭 */
+  body.tab-quote .wrap{max-width:1280px}
+  body.tab-quote .savebar{display:none !important}
+  .quote-frame-wrap{width:100%}
+  .quote-frame{
+    display:block;width:100%;height:calc(100vh - 148px);min-height:620px;
+    border:1px solid var(--line);border-radius:8px;background:#F3EFE7;
+  }
+  @media (prefers-color-scheme: dark){ .quote-frame{background:#151412} }
+  @media (max-width:640px){ .quote-frame{height:calc(100vh - 168px);min-height:560px} }
 </style>
 </head>
 <body>
@@ -236,6 +247,7 @@
       <button class="tab on" data-tab="cases" type="button">시공 사례</button>
       <button class="tab" data-tab="hero" type="button">히어로 · 소개</button>
       <button class="tab" data-tab="contact" type="button">연락처 · 푸터</button>
+      <button class="tab" data-tab="quote" type="button">견적서 작성</button>
     </div>
   </div>
 
@@ -423,9 +435,17 @@
     if(!state){ panel.innerHTML = ""; return; }
     if(tab === "cases") panel.innerHTML = viewCases();
     else if(tab === "hero") panel.innerHTML = viewHero();
+    else if(tab === "quote") panel.innerHTML = viewQuote();
     else panel.innerHTML = viewContact();
+    document.body.classList.toggle("tab-quote", tab === "quote");
+    var qsb = $(".savebar"); if(qsb) qsb.classList.toggle("hidden", tab === "quote");
     $("#saveBtn").disabled = false;
     updateStatus();
+  }
+
+  /* ---- 견적서 작성 ---- */
+  function viewQuote(){
+    return '<div class="quote-frame-wrap"><iframe class="quote-frame" src="/admin/quote/index.html?embed=1" title="견적서 작성" loading="lazy"></iframe></div>';
   }
 
   /* ---- 시공 사례 ---- */
