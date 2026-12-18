@@ -1,4 +1,4 @@
-# 아인 디자인 스튜디오 (https://aindesign.co.kr) robots.txt
+# 아인 디자인 스튜디오 (https://aindesignstudio.co.kr) robots.txt
 User-agent: *
 Allow: /
 Disallow: /admin
@@ -55,4 +55,4 @@ Disallow: /admin
 Disallow: /admin/
 Disallow: /api/
 
-Sitemap: https://aindesign.co.kr/sitemap.xml
+Sitemap: https://aindesignstudio.co.kr/sitemap.xml

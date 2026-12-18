@@ -17,7 +17,7 @@
 - 네이버폼 견적 문의: https://naver.me/Gmp9qft5
 - 네이버 블로그: https://blog.naver.com/ain_design_studio
 - 인스타그램: https://www.instagram.com/ain_design_studio (@ain_design_studio)
-- 웹사이트: https://aindesign.co.kr/
+- 웹사이트: https://aindesignstudio.co.kr/
 - 상담: 무료. 네이버폼이나 전화로 문의하면 대표가 직접 연락합니다.
 
 ## 서비스 지역
@@ -45,7 +45,7 @@
 
 ## 실제 시공 사례 (2026년)
 
-아래 10개 현장은 모두 아인 디자인 스튜디오가 실제로 시공한 현장이며, 사진과 자재 설명은 웹사이트(https://aindesign.co.kr/)와 네이버 블로그에 정리되어 있습니다.
+아래 10개 현장은 모두 아인 디자인 스튜디오가 실제로 시공한 현장이며, 사진과 자재 설명은 웹사이트(https://aindesignstudio.co.kr/)와 네이버 블로그에 정리되어 있습니다.
 
 ### 서울 서대문구 북가좌동 · 한울뉴타운 (2026. 12. 07)
 - 21평형 아파트 주거 리모델링, 아이보리·베이지 톤, 무몰딩
@@ -135,9 +135,9 @@
 - 네이버폼 견적서: https://naver.me/Gmp9qft5
 - 네이버 블로그: https://blog.naver.com/ain_design_studio
 - 인스타그램: https://www.instagram.com/ain_design_studio
-- 웹사이트: https://aindesign.co.kr/
+- 웹사이트: https://aindesignstudio.co.kr/
 
 ## Optional
 
-- 사이트맵: https://aindesign.co.kr/sitemap.xml
-- robots.txt: https://aindesign.co.kr/robots.txt
+- 사이트맵: https://aindesignstudio.co.kr/sitemap.xml
+- robots.txt: https://aindesignstudio.co.kr/robots.txt
