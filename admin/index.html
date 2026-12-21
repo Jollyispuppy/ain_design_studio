@@ -194,6 +194,37 @@
   }
   @media (prefers-color-scheme: dark){ .quote-frame{background:#151412} }
   @media (max-width:640px){ .quote-frame{height:calc(100vh - 168px);min-height:560px} }
+
+  /* 방문자 통계 탭 */
+  body.tab-visitors .savebar{display:none !important}
+  .v-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:14px}
+  @media (min-width:760px){ .v-cards{grid-template-columns:repeat(4,1fr)} }
+  .v-card{background:var(--card);border:1px solid var(--line);padding:13px 13px 11px;min-width:0}
+  .v-card .k{font-size:12px;color:var(--muted);line-height:1.3}
+  .v-card .n{font-size:27px;font-weight:600;line-height:1.15;margin-top:3px;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+  .v-card .n small{font-size:12px;font-weight:400;color:var(--muted);margin-left:3px;letter-spacing:0}
+  .v-card .s{font-size:11px;color:var(--muted);margin-top:5px;line-height:1.45;word-break:keep-all}
+  .v-card.today{border-color:rgba(139,111,86,.55);background:#fff}
+  .v-card.today .k{color:var(--oak);font-weight:600}
+  .v-chart-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:2px}
+  .v-chart{display:flex;align-items:stretch;gap:4px;min-width:640px;padding:2px 2px 0}
+  .v-col{flex:1 1 0;min-width:16px;display:flex;flex-direction:column;align-items:center;min-width:0}
+  .v-plot{position:relative;width:100%;height:176px;padding-top:16px;box-sizing:border-box;display:flex;align-items:flex-end;justify-content:center;border-bottom:1px solid var(--line)}
+  .v-val{position:absolute;left:0;right:0;top:0;height:13px;text-align:center;font-size:10px;line-height:13px;color:var(--oak);font-variant-numeric:tabular-nums}
+  .v-bar{width:100%;max-width:22px;min-height:2px;background:var(--line);border-radius:1px 1px 0 0;transition:height .25s}
+  .v-col.has .v-bar{background:var(--oak)}
+  .v-col.today .v-bar{background:var(--ink)}
+  .v-col.today .v-val{color:var(--ink);font-weight:600}
+  .v-date{height:17px;line-height:17px;font-size:9.5px;color:var(--muted);white-space:nowrap;text-align:center;font-variant-numeric:tabular-nums}
+  .v-table-wrap{overflow-x:auto;border:1px solid var(--line);background:#fff}
+  table.v-table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+  .v-table th,.v-table td{padding:8px 12px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+  .v-table th{font-size:11.5px;color:var(--muted);font-weight:500;background:var(--paper)}
+  .v-table th:first-child,.v-table td:first-child{text-align:left}
+  .v-table tbody tr:last-child td{border-bottom:0}
+  .v-table td.today{font-weight:600}
+  .v-table tfoot td{border-top:1px solid var(--line2);font-weight:600;background:var(--paper);border-bottom:0}
+  .v-badge{display:inline-block;font-size:10.5px;font-weight:500;color:var(--oak);border:1px solid rgba(139,111,86,.35);border-radius:999px;padding:0 6px;margin-left:6px;vertical-align:1px}
 </style>
 </head>
 <body>
@@ -248,6 +279,7 @@
       <button class="tab" data-tab="hero" type="button">히어로 · 소개</button>
       <button class="tab" data-tab="contact" type="button">연락처 · 푸터</button>
       <button class="tab" data-tab="quote" type="button">견적서 작성</button>
+      <button class="tab" data-tab="visitors" type="button">방문자 통계</button>
     </div>
   </div>
 
@@ -436,11 +468,131 @@
     if(tab === "cases") panel.innerHTML = viewCases();
     else if(tab === "hero") panel.innerHTML = viewHero();
     else if(tab === "quote") panel.innerHTML = viewQuote();
+    else if(tab === "visitors") panel.innerHTML = viewVisitors();
     else panel.innerHTML = viewContact();
     document.body.classList.toggle("tab-quote", tab === "quote");
-    var qsb = $(".savebar"); if(qsb) qsb.classList.toggle("hidden", tab === "quote");
+    document.body.classList.toggle("tab-visitors", tab === "visitors");
+    var qsb = $(".savebar"); if(qsb) qsb.classList.toggle("hidden", tab === "quote" || tab === "visitors");
     $("#saveBtn").disabled = false;
     updateStatus();
+    if(tab === "visitors") loadVisitorStats();
+  }
+
+  /* ---- 방문자 통계 ---- */
+  var visitData = null;
+  var visitErr = "";
+
+  function fmtNum(n){
+    var v = Number(n || 0);
+    if(!isFinite(v)) v = 0;
+    return v.toLocaleString("ko-KR");
+  }
+  function visitWeekday(dateStr){
+    var p = String(dateStr).split("-");
+    var d = new Date(Date.UTC(Number(p[0]), Number(p[1]) - 1, Number(p[2])));
+    return ["일","월","화","수","목","금","토"][d.getUTCDay()] || "";
+  }
+  function vCard(label, num, sub, cls){
+    return '<div class="v-card' + (cls ? " " + cls : "") + '">'
+      + '<div class="k">' + label + '</div>'
+      + '<div class="n">' + fmtNum(num) + '<small>명</small></div>'
+      + '<div class="s">' + esc(sub) + '</div></div>';
+  }
+  function vChart(days){
+    var max = 1;
+    days.forEach(function(x){ if(x.visitors > max) max = x.visitors; });
+    var last = days.length - 1;
+    var cols = days.map(function(x, i){
+      var h = x.visitors > 0 ? Math.max(5, Math.round(x.visitors / max * 100)) : 0;
+      var isToday = i === last;
+      var showDate = (i % 5 === 0) || isToday;
+      var p = x.date.split("-");
+      var label = Number(p[1]) + "/" + Number(p[2]);
+      var title = x.date + " (" + visitWeekday(x.date) + ") · 방문자 " + fmtNum(x.visitors) + "명 · 조회수 " + fmtNum(x.views);
+      return '<div class="v-col' + (x.visitors > 0 ? " has" : "") + (isToday ? " today" : "") + '" title="' + esc(title) + '">'
+        + '<div class="v-plot">'
+        +   '<div class="v-val">' + (x.visitors > 0 ? fmtNum(x.visitors) : "") + '</div>'
+        +   '<div class="v-bar" style="height:' + h + '%"></div>'
+        + '</div>'
+        + '<div class="v-date">' + (showDate ? label : "") + '</div>'
+        + '</div>';
+    }).join("");
+    return '<div class="v-chart-scroll"><div class="v-chart">' + cols + '</div></div>';
+  }
+  function vTable(days){
+    var rows = days.slice().reverse().map(function(x, idx){
+      var isToday = idx === 0;
+      var p = x.date.split("-");
+      var dateLabel = p[0] + "." + p[1] + "." + p[2] + " (" + visitWeekday(x.date) + ")";
+      var c = isToday ? ' class="today"' : '';
+      return '<tr><td' + c + '>' + dateLabel + (isToday ? '<span class="v-badge">오늘</span>' : '') + '</td>'
+        + '<td' + c + '>' + fmtNum(x.visitors) + '</td>'
+        + '<td' + c + '>' + fmtNum(x.views) + '</td></tr>';
+    }).join("");
+    var sumV = 0, sumP = 0;
+    days.forEach(function(x){ sumV += x.visitors; sumP += x.views; });
+    return '<div class="v-table-wrap"><table class="v-table">'
+      + '<thead><tr><th>날짜</th><th>방문자수 (UV)</th><th>조회수 (PV)</th></tr></thead>'
+      + '<tbody>' + rows + '</tbody>'
+      + '<tfoot><tr><td>최근 ' + days.length + '일 합계</td><td>' + fmtNum(sumV) + '</td><td>' + fmtNum(sumP) + '</td></tr></tfoot>'
+      + '</table></div>';
+  }
+  function viewVisitors(){
+    return '<div class="block">'
+      + '<div class="row-between"><h2><span class="num">VISITORS</span> 방문자 통계</h2>'
+      + '<button class="btn btn-line btn-sm" id="visitRefresh" type="button">↻ 새로고침</button></div>'
+      + '<p class="hint">Asia/Seoul 기준 오늘부터 최근 30일입니다. 같은 날 같은 기기에서 새로고침해도 방문자는 한 번만 집계되고, 봇·크롤러는 제외됩니다.</p>'
+      + '<div id="visitBody">' + viewVisitorsBody() + '</div>'
+      + '</div>';
+  }
+  function viewVisitorsBody(){
+    if(!visitData){
+      if(visitErr) return '<div class="empty">' + esc(visitErr) + '</div>';
+      return '<div class="empty">불러오는 중…</div>';
+    }
+    var d = visitData;
+    var today = d.today || { date: "", visitors: 0, views: 0 };
+    var yest = d.yesterday || { date: "", visitors: 0, views: 0 };
+    var l7 = d.last7Days || { visitors: 0, views: 0 };
+    var l30 = d.last30Days || { visitors: 0, views: 0 };
+    var total = d.total || { visitors: 0, views: 0 };
+    var days = d.days || [];
+    return '<div class="v-cards">'
+      + vCard("오늘 방문자", today.visitors, today.date + " · 조회수 " + fmtNum(today.views), "today")
+      + vCard("어제 방문자", yest.visitors, yest.date + " · 조회수 " + fmtNum(yest.views), "")
+      + vCard("최근 7일 합계", l7.visitors, l7.from + " ~ " + l7.to + " · 조회수 " + fmtNum(l7.views), "")
+      + vCard("최근 30일 합계", l30.visitors, l30.from + " ~ " + l30.to + " · 조회수 " + fmtNum(l30.views), "")
+      + '</div>'
+      + (visitErr ? '<div class="note-box" style="margin-bottom:12px"><b>새로고침 실패</b>' + esc(visitErr) + '</div>' : '')
+      + '<div class="block" style="background:#fff;padding:14px 12px 10px">'
+      +   '<div class="row-between" style="margin-bottom:6px"><h2 style="font-size:13.5px">최근 30일 일별 방문자</h2><span class="muted small">단위: 명 · KST</span></div>'
+      +   vChart(days)
+      + '</div>'
+      + '<div class="row-between" style="margin:4px 0 8px"><h2 style="font-size:13.5px">일별 상세</h2><span class="muted small">누적 방문자 ' + fmtNum(total.visitors) + '명 · 누적 조회수 ' + fmtNum(total.views) + '</span></div>'
+      + vTable(days);
+  }
+  function loadVisitorStats(){
+    visitErr = "";
+    var btn = $("#visitRefresh");
+    if(btn){ btn.disabled = true; btn.textContent = "불러오는 중…"; }
+    api("/api/visit").then(function(r){
+      if(r.status === 401){ showLogin(true, "다시 로그인해 주세요."); return; }
+      if(!r.ok || !r.body || !r.body.ok){
+        visitErr = (r.body && r.body.message) || "방문자 통계를 불러오지 못했습니다.";
+      } else {
+        visitData = r.body;
+      }
+      var b = $("#visitBody");
+      if(b && tab === "visitors") b.innerHTML = viewVisitorsBody();
+      var rb = $("#visitRefresh");
+      if(rb){ rb.disabled = false; rb.textContent = "↻ 새로고침"; }
+    }).catch(function(){
+      visitErr = "서버에 연결하지 못했습니다.";
+      var b = $("#visitBody");
+      if(b && tab === "visitors") b.innerHTML = viewVisitorsBody();
+      var rb = $("#visitRefresh");
+      if(rb){ rb.disabled = false; rb.textContent = "↻ 새로고침"; }
+    });
   }
 
   /* ---- 견적서 작성 ---- */
@@ -610,6 +762,7 @@
     if(!btn) return;
 
     if(btn.dataset.tab){ tab = btn.dataset.tab; render(); return; }
+    if(btn.id === "visitRefresh"){ loadVisitorStats(); return; }
     if(btn.id === "newCase"){ openCase(-1); return; }
 
     var row = btn.closest(".case");
