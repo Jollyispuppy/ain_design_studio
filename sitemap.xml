@@ -2,12 +2,40 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://aindesignstudio.co.kr/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://aindesignstudio.co.kr/og-image.jpg</image:loc>
-      <image:title>아인 디자인 스튜디오 — 아파트·상가 인테리어 디자인·시공</image:title>
+      <image:title>아인 디자인 스튜디오 — 아파트·상가·신혼집 인테리어 디자인·시공</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://aindesignstudio.co.kr/newlywed-interior/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aindesignstudio.co.kr/lotte-living.jpg</image:loc>
+      <image:title>신혼집 인테리어 — 월계동 롯데캐슬 루나 24평형 거실</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aindesignstudio.co.kr/hanul-living.jpg</image:loc>
+      <image:title>신혼집 인테리어 — 북가좌동 한울뉴타운 21평형 거실</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://aindesignstudio.co.kr/seoul-remodeling/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aindesignstudio.co.kr/hyundai2-living.jpg</image:loc>
+      <image:title>서울 구축 리모델링 — 창동 현대2차 35평형 거실</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aindesignstudio.co.kr/hyundai3-living.jpg</image:loc>
+      <image:title>서울 구축 리모델링 — 상계동 현대3아파트 30평형 거실</image:title>
     </image:image>
   </url>
 </urlset>
