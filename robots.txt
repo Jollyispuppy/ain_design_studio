@@ -4,6 +4,8 @@ Allow: /
 Disallow: /admin
 Disallow: /admin/
 Disallow: /api/
+Disallow: /proposal
+Disallow: /proposal/
 
 # 검색엔진 크롤러 (Google · Bing · Naver)
 User-agent: Googlebot
@@ -11,18 +13,24 @@ Allow: /
 Disallow: /admin
 Disallow: /admin/
 Disallow: /api/
+Disallow: /proposal
+Disallow: /proposal/
 
 User-agent: Bingbot
 Allow: /
 Disallow: /admin
 Disallow: /admin/
 Disallow: /api/
+Disallow: /proposal
+Disallow: /proposal/
 
 User-agent: Yeti
 Allow: /
 Disallow: /admin
 Disallow: /admin/
 Disallow: /api/
+Disallow: /proposal
+Disallow: /proposal/
 
 # AI 검색 · 챗봇 크롤러 (OpenAI / ChatGPT 검색, Perplexity 등)
 User-agent: OAI-SearchBot
@@ -30,29 +38,39 @@ Allow: /
 Disallow: /admin
 Disallow: /admin/
 Disallow: /api/
+Disallow: /proposal
+Disallow: /proposal/
 
 User-agent: GPTBot
 Allow: /
 Disallow: /admin
 Disallow: /admin/
 Disallow: /api/
+Disallow: /proposal
+Disallow: /proposal/
 
 User-agent: ChatGPT-User
 Allow: /
 Disallow: /admin
 Disallow: /admin/
 Disallow: /api/
+Disallow: /proposal
+Disallow: /proposal/
 
 User-agent: Google-Extended
 Allow: /
 Disallow: /admin
 Disallow: /admin/
 Disallow: /api/
+Disallow: /proposal
+Disallow: /proposal/
 
 User-agent: PerplexityBot
 Allow: /
 Disallow: /admin
 Disallow: /admin/
 Disallow: /api/
+Disallow: /proposal
+Disallow: /proposal/
 
 Sitemap: https://aindesignstudio.co.kr/sitemap.xml
