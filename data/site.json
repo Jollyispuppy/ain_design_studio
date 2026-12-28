@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T05:00:00.000Z",
+  "updatedAt": "2026-12-28T01:00:00.000Z",
   "hero": {
     "plate": "Plate 01 — Living, 북가좌동",
     "eyebrowBold": "Interior",
@@ -93,6 +93,80 @@
     "note": "Portfolio — 2026 site records"
   },
   "cases": [
+    {
+      "id": "junggye7",
+      "visible": true,
+      "cat": "20",
+      "area": 18,
+      "size": "18평형",
+      "kind": "아파트 · 주거",
+      "place": "서울 노원구 중계동",
+      "building": "중계주공7단지",
+      "date": "2026. 12. 28",
+      "logNo": "224533145479",
+      "title": "중계주공7단지",
+      "tags": ["18평형", "우드 앤 화이트", "2027 트렌드"],
+      "brief": "미니멀하면서 최대한 넓어 보이게. 18평형의 좁은 싱크대 공간을 상하부장 확장으로 늘려 수납을 극대화하고, 2027년 트렌디한 우드 앤 화이트로 완성한 구축 리모델링입니다.",
+      "specs": [
+        ["벽지", "디아망 회벽 크림 화이트"],
+        ["몰딩·걸레받이", "PS170"],
+        ["바닥", "LX 2.2T 오크샌드 장판"],
+        ["현관", "아이보리 600각 타일 · 안도크림 신발장 · 현관문 안쪽 PS138 · 크림색 도어클로저·도어락 · 구름 현관등"],
+        ["주방", "안도크림 상부장 · 조슈아 라이트 하부장 · 백조 사각볼 · 폭포 수전"],
+        ["방문", "조슈아 라이트"],
+        ["조명", "안방 슬림엣지등 · 아이방 키치한 디자인 조명"],
+        ["욕실", "아이보리 타일 · 에떼르노 세면·샤워수전 · 무광 니켈 수건 선반·액세서리"],
+        ["발코니", "창고 2단 수납장 목공 설계"]
+      ],
+      "points": [
+        "18평형의 좁은 싱크대 공간을 상하부장 확장으로 늘려 수납을 극대화했습니다.",
+        "2027년 트렌디한 우드 앤 화이트 — 안도크림 상부장과 조슈아 라이트 하부장·방문으로 전체 톤을 통일했습니다.",
+        "현관은 아이보리 600각 타일·안도크림 신발장·크림색 도어클로저·구름 현관등으로 어두워 보이지 않게 마감했습니다.",
+        "욕실은 아이보리 타일과 에떼르노 수전, 무광 니켈 수건 선반으로 통일해 고급스러움을 더했습니다."
+      ],
+      "images": [
+        {
+          "f": "junggye7-kitchen.jpg",
+          "a": "안도크림 상부장과 조슈아 라이트 하부장으로 확장한 중계주공7단지 18평형 주방"
+        },
+        {
+          "f": "junggye7-entrance.jpg",
+          "a": "아이보리 600각 타일과 안도크림 신발장, 구름 현관등이 있는 현관"
+        },
+        {
+          "f": "junggye7-living.jpg",
+          "a": "거실에서 바라본 주방과 현관 — 우드 앤 화이트 톤으로 통일한 공간"
+        },
+        {
+          "f": "junggye7-kitchen-door.jpg",
+          "a": "유리 미닫이문 옆으로 길게 이어지는 조슈아 라이트 하부장 주방"
+        },
+        {
+          "f": "junggye7-faucet.jpg",
+          "a": "백조 사각볼과 폭포 수전"
+        },
+        {
+          "f": "junggye7-room-kids.jpg",
+          "a": "구름 디자인 조명을 단 아이방 — 회벽 크림 화이트 벽지와 오크샌드 장판"
+        },
+        {
+          "f": "junggye7-wall.jpg",
+          "a": "디아망 회벽 크림 화이트 벽지와 PS170 걸레받이, 오크샌드 장판의 코너"
+        },
+        {
+          "f": "junggye7-bath-towel.jpg",
+          "a": "아이보리 타일과 무광 니켈 수건 선반으로 마감한 욕실"
+        },
+        {
+          "f": "junggye7-bath-faucet.jpg",
+          "a": "에떼르노 세면수전과 아이보리 타일"
+        },
+        {
+          "f": "junggye7-balcony.jpg",
+          "a": "발코니 창고에 목공으로 설계한 2단 수납장"
+        }
+      ]
+    },
     {
       "id": "hanul",
       "visible": true,
@@ -618,6 +692,16 @@
     "junggye-bath.jpg",
     "junggye-kitchen.jpg",
     "junggye-living.jpg",
+    "junggye7-balcony.jpg",
+    "junggye7-bath-faucet.jpg",
+    "junggye7-bath-towel.jpg",
+    "junggye7-entrance.jpg",
+    "junggye7-faucet.jpg",
+    "junggye7-kitchen-door.jpg",
+    "junggye7-kitchen.jpg",
+    "junggye7-living.jpg",
+    "junggye7-room-kids.jpg",
+    "junggye7-wall.jpg",
     "logo.png",
     "lotte-bath.jpg",
     "lotte-bedroom.jpg",
