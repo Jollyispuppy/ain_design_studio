@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:00:00.000Z",
+  "updatedAt": "2026-12-31T12:30:00.000Z",
   "hero": {
     "plate": "Plate 01 — Living, 북가좌동",
     "eyebrowBold": "Interior",
@@ -93,6 +93,85 @@
     "note": "Portfolio — 2026 site records"
   },
   "cases": [
+    {
+      "id": "dongahighvill",
+      "visible": true,
+      "cat": "20",
+      "area": 23,
+      "size": "23평형",
+      "kind": "아파트 · 주거",
+      "place": "서울 강동구 천호동",
+      "building": "동아하이빌",
+      "date": "2026. 12. 31",
+      "logNo": "224538453338",
+      "title": "동아하이빌",
+      "tags": ["23평형", "신혼집", "그레이지·베이지·아이보리", "전체 샷시 포함 평당 160"],
+      "brief": "한정된 예산 안에서 단열과 미니멀한 디자인을 최대한 살린 23평형 신혼집입니다. 그레이지·베이지·아이보리 톤으로 차분하게 마감하고, 전체 샷시 포함 평당 160으로 완성했습니다.",
+      "specs": [
+        ["벽지", "디아망 회벽화이트 PR002-01"],
+        ["몰딩·걸레받이", "영림 PS170"],
+        ["바닥", "2.2T 자연애 ZJ33872-11"],
+        ["현관", "그레이 600각 타일 · 한솔 샌드그레이M 신발장(하단 띄움·중앙 오픈장) · 3연동 중문 영림 PS170"],
+        ["거실", "소브 실링팬 · 간접조명 · 다운라이트 · 확장부 코너 보일러실 맞춤 수납장"],
+        ["주방", "한솔 샌드그레이M ㄷ자 주방 · 백조 사각볼 · 폭포수전"],
+        ["방", "붙박이장 · 맞춤 수납장 · 아이방 이중 단열·실링팬"],
+        ["욕실", "은은한 그레이 톤 타일"],
+        ["발코니", "터닝도어 · 세탁기 뒤 선반"]
+      ],
+      "points": [
+        "한정된 예산 안에서 단열과 미니멀한 디자인을 최대한 살리고, 전체 샷시 포함 평당 160으로 완성했습니다.",
+        "그레이지·베이지·아이보리 톤으로 집 전체를 차분하게 통일하고, 넓은 창호와 다운라이트·간접조명으로 개방감을 살렸습니다.",
+        "현관은 그레이 600각 타일과 한솔 샌드그레이M 신발장으로 마감하고, 하단 띄움·중앙 오픈장과 3연동 중문으로 좁아 보이던 공간에 개방감을 더했습니다.",
+        "주방은 한솔 샌드그레이M ㄷ자 레이아웃에 서랍형 하부장과 천장 라인을 맞춘 상부장으로 동선과 수납을 함께 잡았습니다.",
+        "아이방은 단열을 두 겹으로 보강해 따뜻하게 하고 실링팬을 설치했으며, 발코니는 터닝도어와 세탁기 뒤 선반으로 단열과 수납을 챙겼습니다."
+      ],
+      "images": [
+        {
+          "f": "dongahighvill-living.jpg",
+          "a": "그레이지 톤으로 마감한 천호동 동아하이빌 23평형 거실 — 소브 실링팬과 다운라이트, ㄷ자 주방이 이어지는 공간"
+        },
+        {
+          "f": "dongahighvill-living-balcony.jpg",
+          "a": "발코니 창호 옆 소파와 다이닝 테이블 — 실링팬과 간접조명이 켜진 거실"
+        },
+        {
+          "f": "dongahighvill-entrance.jpg",
+          "a": "그레이 600각 타일과 한솔 샌드그레이M 신발장(중앙 오픈장)이 있는 현관"
+        },
+        {
+          "f": "dongahighvill-hall.jpg",
+          "a": "영림 PS170 3연동 중문 너머로 거실과 주방이 보이는 복도"
+        },
+        {
+          "f": "dongahighvill-kitchen.jpg",
+          "a": "한솔 샌드그레이M ㄷ자 주방 — 냉장고 옆 오픈장과 간접조명 상부장"
+        },
+        {
+          "f": "dongahighvill-sink.jpg",
+          "a": "백조 사각볼과 폭포수전, 서랍형 하부장으로 마감한 주방 싱크대"
+        },
+        {
+          "f": "dongahighvill-room-kids.jpg",
+          "a": "이중 단열 창호와 실링팬을 넣은 아이방 — 디아망 회벽화이트 벽지와 2.2T 자연애 장판"
+        },
+        {
+          "f": "dongahighvill-bedroom.jpg",
+          "a": "붙박이장과 맞춤 수납장을 넣은 침실 — 회벽화이트 벽과 영림 PS170 몰딩·걸레받이"
+        },
+        {
+          "f": "dongahighvill-bath.jpg",
+          "a": "은은한 그레이 톤 타일과 유리 샤워부스로 마감한 욕실"
+        },
+        {
+          "f": "dongahighvill-balcony.jpg",
+          "a": "발코니로 이어지는 터닝도어와 창가 다이닝 테이블"
+        },
+        {
+          "f": "dongahighvill-laundry.jpg",
+          "a": "세탁기 뒤쪽으로 선반을 설치해 생활용품을 정리한 발코니 세탁 공간"
+        }
+      ]
+    },
     {
       "id": "junggye7",
       "visible": true,
@@ -670,6 +749,17 @@
     "dongah-bath.jpg",
     "dongah-kitchen.jpg",
     "dongah-living.jpg",
+    "dongahighvill-balcony.jpg",
+    "dongahighvill-bath.jpg",
+    "dongahighvill-bedroom.jpg",
+    "dongahighvill-entrance.jpg",
+    "dongahighvill-hall.jpg",
+    "dongahighvill-kitchen.jpg",
+    "dongahighvill-laundry.jpg",
+    "dongahighvill-living-balcony.jpg",
+    "dongahighvill-living.jpg",
+    "dongahighvill-room-kids.jpg",
+    "dongahighvill-sink.jpg",
     "geumho-door.jpg",
     "geumho-kitchen.jpg",
     "geumho-living.jpg",
